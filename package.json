@@ -1,0 +1,17 @@
+{
+  "name": "agentic-assessment",
+  "version": "0.1.0",
+  "description": "A tool-agnostic evaluation framework for Agentic AI.",
+  "type": "module",
+  "bin": {
+    "agentic-assessment": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/cli.js"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.5",
+    "typescript": "^7.1.2"
+  }
+}
