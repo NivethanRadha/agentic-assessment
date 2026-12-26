@@ -1,0 +1,11 @@
+# Installed dependencies and compiler output
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Local environment and diagnostics
+.env
+.env.*
+!.env.example
+npm-debug.log*
+.DS_Store
